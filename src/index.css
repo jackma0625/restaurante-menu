@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-dragon-red: #b91c1c;
+  --color-dragon-red-dark: #991b1b;
+  --color-dragon-red-light: #dc2626;
+  --color-dragon-black: #0a0a0a;
+  --color-dragon-charcoal: #1a1a1a;
+  --color-dragon-cream: #faf7f2;
+  --color-dragon-cream-dark: #f0ebe3;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Outfit', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 bg-dragon-cream font-sans text-dragon-charcoal antialiased;
+  }
+}
